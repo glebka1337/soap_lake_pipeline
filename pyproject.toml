@@ -1,0 +1,10 @@
+[project]
+name = "soap-lake-pipeline"
+version = "0.1.0"
+description = "Data pipeline for processing e-commerce events"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faker>=40.5.1",
+    "kafka-python>=2.3.0",
+]

@@ -1,0 +1,7 @@
+version: 2
+
+models:
+  - name: mart_event_counts
+    description: "Aggregated event counts by type and date"
+  - name: mart_sales_funnel
+    description: "Conversion funnel analysis from view to purchase"

@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+dbt_project/logs/
+dbt_project/target/
+airflow/logs/
+airflow/dags/__pycache__/
+PG_VERSION
+data/
+minio_data/
+clickhouse_data/
+postgres_data/
+.DS_Store

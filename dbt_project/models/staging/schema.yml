@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: soap_lake_raw
+    schema: "{{ env_var('CLICKHOUSE_DB', 'soap_lake') }}"
+    tables:
+      - name: raw_events
+        description: "Raw events from Kafka, ingested via ClickHouse Materialized View"
+
+models:
+  - name: stg_events
+    description: "Staging table for raw events, standardizing datatypes and business names."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: event_date
+        description: "Truncated date of the event for easy partitioning and aggregation."
+      - name: session_id
+        tests:
+          - not_null
